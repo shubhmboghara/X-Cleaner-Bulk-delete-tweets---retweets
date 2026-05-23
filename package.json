@@ -1,0 +1,24 @@
+{
+  "name": "x-cleaner",
+  "version": "1.0.0",
+  "description": "Bulk delete your X (Twitter) tweets and retweets by date range",
+  "homepage": "https://github.com/yourusername/x-cleaner",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/x-cleaner.git"
+  },
+  "author": "X Cleaner Contributors",
+  "license": "MIT",
+  "keywords": [
+    "chrome-extension",
+    "twitter",
+    "x",
+    "delete-tweets",
+    "privacy",
+    "bulk-delete",
+    "automation"
+  ],
+  "engines": {
+    "chrome": ">=90"
+  }
+}
